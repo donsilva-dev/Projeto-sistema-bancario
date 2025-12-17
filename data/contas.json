@@ -1,0 +1,49 @@
+[
+	{
+		"tipo": "corrente",
+		"cpf": "1",
+		"agencia": "0001",
+		"numero": "1",
+		"saldo": 29.0,
+		"extrato": [
+			{
+				"tipo": "transferencia",
+				"valor": 20.0,
+				"data": "2025-12-16T10:50:21.951627",
+				"cpfDestino": "2"
+			},
+			{
+				"tipo": "transferencia",
+				"valor": 5.0,
+				"data": "2025-12-16T10:52:58.238706",
+				"cpfDestino": "2"
+			},
+			{
+				"tipo": "deposito",
+				"valor": 20.0,
+				"data": "2025-12-16T11:03:36.051370"
+			}
+		]
+	},
+	{
+		"tipo": "poupanca",
+		"cpf": "2",
+		"agencia": "0002",
+		"numero": "2",
+		"saldo": 55.0,
+		"extrato": [
+			{
+				"tipo": "deposito",
+				"valor": 20.0,
+				"data": "2025-12-16T10:50:21.951627",
+				"cpfOrigem": "1"
+			},
+			{
+				"tipo": "deposito",
+				"valor": 5.0,
+				"data": "2025-12-16T10:52:58.238706",
+				"cpfOrigem": "1"
+			}
+		]
+	}
+]
